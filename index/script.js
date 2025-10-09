@@ -1,36 +1,24 @@
-//pego o input do usuario e atribuo ele a variavel
-const characterId = document.getElementById('characterId');
+//armazeno o valor da api em uma variavel
+const URL = 'https://rickandmortyapi.com/api'
 
-//cria uma função que vai carregar as informações da api
-const fetchApi = async (value) => {
-    const result = await fetch(`https://rickandmortyapi.com/api/character/${value}`);
-    const data = await result.json();
-    return data;
-};
 
-// Função para preencher os cards na tela
-const fillCards = async () => {
-    // Pega todos os elementos com a classe 'card'
-    const cards = document.querySelectorAll('.card');
-    
-    // Cria um array de Promises, uma para cada card
-    const characterPromises = Array.from(cards).map((_, index) => {
-        // Busca o personagem com ID correspondente (1, 2, 3, ...)
-        return fetchApi(index + 1);
-    });
+//crio uma funcão que vai chamar minha Api
+ async function CallApi () {
+    const resp = await fetch(URL);
+    if (resp.status=== 200) {
+        const obj = await resp.json();
+        const data = JSON.stringify(obj)
+        console.log(data)
+        return data
+    }
+}
 
-    // Espera todas as buscas terminarem
-    const characters = await Promise.all(characterPromises);
-
-    // Preenche cada card com os dados do personagem correspondente
-    cards.forEach((card, index) => {
-        const character = characters[index];
-        card.querySelector('.content').textContent = `ID: ${character.id} - Nome: ${character.name}`;
-        card.querySelector('.img').src = character.image;
-        card.querySelector('.img').alt = `Imagem do personagem ${character.name}`;
-    });
-};
-
-(async () => {
-    await fillCards();
-})();
+async function mapApi() {
+    const resp = await fetch(URL);
+    if (resp.status=== 200) {
+        const obj = await resp.json();
+        return Object.entries(obj);
+    }
+}
+CallApi()
+mapApi()
