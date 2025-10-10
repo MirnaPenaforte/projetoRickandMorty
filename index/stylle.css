@@ -42,7 +42,7 @@ header{
 
 #Cardsconteiner{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
     justify-items: center;
     gap: 40px;
     margin: 0px auto;
@@ -160,4 +160,9 @@ display: flex;
     gap: 10px;
     font-size: 36px;
     color: white;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
 }

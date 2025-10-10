@@ -1,14 +1,13 @@
-//armazeno o valor da api em uma variavel
-const URL = 'https://rickandmortyapi.com/api/character/1,2,3,4,5,6'
-
-
 //crio uma funcão que vai chamar minha Api
  async function CallApi () {
+    
+    const URL = 'https://rickandmortyapi.com/api/character'
+
     const resp = await fetch(URL);
     if (resp.status=== 200) {
         const obj = await resp.json();
         console.log(obj)
-        return obj
+        return obj.results;
     }
 }
 //chamo a funcão
