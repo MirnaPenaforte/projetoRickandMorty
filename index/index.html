@@ -11,21 +11,22 @@
         <img id="logoRick" src="imagens/logoAds.png" alt="logo Rick and Morty">
 
         <img id="logoAds" src="imagens/LogoRick.png" alt="logo ADS">
+
+        <img id= "logoMorty" src="imagens/Loading component.png" alt="">
     </header>
 
     <div id="containerPesquisar">
-        <form action="" method="get">
-            <input type="number" id="characterId" placeholder="Pesquisar Personagens">
-            <button id="btnSearch">Pesquisar</button>
-        </form>
-    
-    
+    <form action="" method="get" id="searchForm">
+        <input type="string" id="characterId" placeholder="Pesquisar ID do Personagem">
+        <button type="submit" id="btnSearch">Pesquisar</button>
+    </form>
+
 
     <div id="Cardsconteiner"></div>
 
     <div class="button">
-        <button onclick="" class="buttonreturn">Voltar</button>
-        <button onclick="" class="buttonnext">Proximo</button>
+        <button onclick="previousPage()" class="buttonreturn">Voltar</button>
+        <button onclick="nextPage()" class="buttonnext">Proximo</button>
     </div>
  
     
