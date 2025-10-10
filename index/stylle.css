@@ -55,7 +55,7 @@ header{
         justify-content: center;
         flex-direction: column;
         padding: 14px;
-        color: black;
+        color: rgb(241, 238, 238);
         gap: 14px;
         text-decoration: none;
         background-color: #9e6b6b;
