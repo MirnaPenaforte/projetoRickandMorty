@@ -1,0 +1,252 @@
+/* ============================= */
+/* 0. Configurações Básicas e Variáveis da Landing Page */
+/* ============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Variáveis do seu CSS principal */
+    --cor-fundo: #000000;
+    --cor-primaria: #03B2A5;
+    /* Verde/Ciano Primário */
+    --cor-secundaria: #153835;
+    /* Fundo Secundário (Card) */
+    --cor-borda-card: #05887C;
+    /* Borda dos Cards */
+    --cor-texto: #F5F5F5;
+    --cor-destaque: #E8FF7B;
+    /* Amarelo Destaque (similar ao Morty) */
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: 'Arial', sans-serif;
+    color: var(--cor-texto);
+}
+
+/* ============================= */
+/* 1. Header (Mantido Idêntico à Landing Page) */
+/* ============================= */
+header {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    background-color: var(--cor-fundo);
+    border-bottom: 3px solid var(--cor-primaria);
+    box-shadow: 0 4px 10px rgba(3, 178, 165, 0.4);
+}
+
+#logoRick,
+#logoAds,
+#logoMorty {
+    max-width: 150px;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* ============================= */
+/* 2. Navegação (Botão Voltar) */
+/* ============================= */
+.navegacao {
+    padding: 15px 5%;
+    background-color: #080808;
+    /* Fundo um pouco mais escuro que o card */
+}
+
+.back-link-button {
+    /* Estilo do botão "Voltar" usando a cor primária */
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-fundo);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.1s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.back-link-button:hover {
+    background-color: #05e6d6;
+    transform: translateY(-2px);
+}
+
+/* Garante que o conteúdo não fique muito largo */
+#detalhesContainer {
+    padding: 30px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ============================= */
+/* 3. Estilo Base para as Seções (CARDS) */
+/* ============================= */
+.details-section,
+.details-info-area {
+    /* Estilo base do card, similar ao .personagemCard */
+    background-color: var(--cor-secundaria);
+    border: 2px solid var(--cor-borda-card);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 15px var(--cor-borda-card);
+}
+
+.details-section h2 {
+    color: var(--cor-destaque);
+    /* Títulos em cor de destaque */
+    border-bottom: 2px solid var(--cor-destaque);
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* ============================= */
+/* 4. Informações Principais do Personagem (Card 1) */
+/* ============================= */
+.details-main-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 40px;
+    /* Remove o estilo de card base para que o .details-info-area o aplique */
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.details-image-area img {
+    width: 100%;
+    max-width: 200px;
+    /* Tamanho da imagem de destaque */
+    height: auto;
+    border-radius: 50%;
+    /* Imagem redonda */
+    border: 5px solid var(--cor-primaria);
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.details-info-area {
+    /* Este div é o card que envolve as infos principais */
+    border-left: 5px solid var(--cor-destaque);
+    padding: 25px;
+}
+
+.details-info-area h1 {
+    color: var(--cor-destaque);
+    font-size: 2.5em;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.details-info-area strong {
+    color: var(--cor-texto);
+}
+
+/* ============================= */
+/* 5. Localização e Origem (Card 2) */
+/* ============================= */
+#locationInfo {
+    border-left: 5px solid var(--cor-primaria);
+}
+
+.location-cards-container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr;
+    /* Padrão Mobile */
+}
+
+.location-card {
+    background-color: #2a4c49;
+    /* Sub-card com tom ligeiramente diferente */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda-card);
+}
+
+.location-card h3 {
+    color: var(--cor-primaria);
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+/* ============================= */
+/* 6. Lista de Episódios (Card 3) */
+/* ============================= */
+#episodeList {
+    border-left: 5px solid var(--cor-destaque);
+}
+
+.episode-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.episode-list li {
+    background-color: #2a4c49;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    border-left: 4px solid var(--cor-primaria);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.05em;
+}
+
+.episode-list li:hover {
+    background-color: #355d59;
+}
+
+.episode-date {
+    font-size: 0.9em;
+    color: #AAAAAA;
+    text-align: right;
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+/* ============================= */
+/* 7. Media Query (Desktop/Tablet) */
+/* ============================= */
+@media (min-width: 768px) {
+
+    /* Informações Principais: Layout ao lado (Imagem e Info) */
+    .details-main-section {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .details-image-area {
+        flex-shrink: 0;
+        margin-right: 30px;
+    }
+
+    .details-image-area img {
+        margin: 0;
+    }
+
+    .details-info-area {
+        flex-grow: 1;
+        padding-top: 0;
+    }
+
+    /* Localização: 2 Colunas */
+    .location-cards-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}

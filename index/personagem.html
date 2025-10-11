@@ -1,22 +1,31 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rick and Morty</title>
-    <link rel="stylesheet" href="stylle.css">
+    <title>Detalhes do Personagem - Rick and Morty</title>
+    <link rel="stylesheet" href="detalhes.css">
 </head>
+
 <body>
-<header>
-    <img id="logoRick" src="imagens/logoAds.png" alt="logo Rick and Morty">
+    <header>
+        <img id="logoRick" src="imagens/logoAds.png" alt="logo Rick and Morty">
+        <img id="logoAds" src="imagens/LogoRick.png" alt="logo ADS">
+        <img id="logoMorty" src="imagens/Loading component.png" alt="">
+    </header>
 
-    <img id="logoAds" src="imagens/LogoRick.png" alt="logo ADS">
-</header>
-    
-    <div id="detalhesContainer"></div>
+    <div class="navegacao">
+        <a href="index.html" class="back-link-button">
+            ← Voltar para a Home
+        </a>
+    </div>
 
-
+    <div id="detalhesContainer">
+        <h1 class="loading-text">Carregando detalhes do personagem...</h1>
+    </div>
 
     <script src="detalhes.js"></script>
 </body>
+
 </html>
