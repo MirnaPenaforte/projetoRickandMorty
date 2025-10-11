@@ -18,18 +18,30 @@ function renderCards(arrayDePersonagens) {
     const container = document.getElementById('Cardsconteiner');
 
     arrayDePersonagens.forEach(personagem => {
-        const linkElement = document.createElement('a');
-        const imgElement = document.createElement('img');
 
+        const linkElement = document.createElement('a');
+    
         linkElement.classList.add('personagemCard');
 
+        const imgElement = document.createElement('img');
         imgElement.src = personagem.image;
         imgElement.alt = `Foto de ${personagem.name}`;
 
-        linkElement.href = `personagem.html?id=${personagem.id}`;
-        linkElement.textContent = `Nome: ${personagem.name} Especie: ${personagem.species}`;
+        const textContainer = document.createElement('div');
+        textContainer.classList.add('card-text-wrapper');
 
-        linkElement.prepend(imgElement);
+        const nameElement = document.createElement('p');
+        nameElement.textContent = personagem.name;
+        nameElement.classList.add('card-name'); 
+        const idElement = document.createElement('p');
+        idElement.textContent = `Especie: ${personagem.species}`;
+        idElement.classList.add('card-id'); 
+        linkElement.href = `personagem.html?id=${personagem.id}`;
+
+        linkElement.appendChild(imgElement);
+        textContainer.appendChild(nameElement);
+        textContainer.appendChild(idElement);
+        linkElement.appendChild(textContainer);
         container.appendChild(linkElement);
     });
 }
