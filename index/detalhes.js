@@ -4,11 +4,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 const API_BASE_URL = 'https://rickandmortyapi.com/api/';
 
-/**
- * Funções auxiliares para buscar dados e retornar HTML em formato string.
- */
-
-// Retorna uma string HTML para a seção de detalhes principais
 function getCharacterInfoHtml(character) {
     return `
         <div class="details-main-section">
