@@ -1,6 +1,4 @@
-/* ============================= */
-/* 0. Configurações Básicas e Variáveis da Landing Page */
-/* ============================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -8,17 +6,17 @@
 }
 
 :root {
-    /* Variáveis do seu CSS principal */
+    
     --cor-fundo: #000000;
     --cor-primaria: #03B2A5;
-    /* Verde/Ciano Primário */
+    
     --cor-secundaria: #153835;
-    /* Fundo Secundário (Card) */
+  
     --cor-borda-card: #05887C;
-    /* Borda dos Cards */
+   
     --cor-texto: #F5F5F5;
     --cor-destaque: #E8FF7B;
-    /* Amarelo Destaque (similar ao Morty) */
+    
 }
 
 body {
@@ -27,9 +25,6 @@ body {
     color: var(--cor-texto);
 }
 
-/* ============================= */
-/* 1. Header (Mantido Idêntico à Landing Page) */
-/* ============================= */
 header {
     width: 100%;
     height: 120px;
@@ -50,17 +45,12 @@ header {
     object-fit: contain;
 }
 
-/* ============================= */
-/* 2. Navegação (Botão Voltar) */
-/* ============================= */
 .navegacao {
     padding: 15px 5%;
     background-color: #080808;
-    /* Fundo um pouco mais escuro que o card */
 }
 
 .back-link-button {
-    /* Estilo do botão "Voltar" usando a cor primária */
     display: inline-block;
     padding: 10px 20px;
     background-color: var(--cor-primaria);
@@ -78,19 +68,16 @@ header {
     transform: translateY(-2px);
 }
 
-/* Garante que o conteúdo não fique muito largo */
+
 #detalhesContainer {
     padding: 30px 5%;
     max-width: 1200px;
     margin: 0 auto;
 }
 
-/* ============================= */
-/* 3. Estilo Base para as Seções (CARDS) */
-/* ============================= */
+
 .details-section,
 .details-info-area {
-    /* Estilo base do card, similar ao .personagemCard */
     background-color: var(--cor-secundaria);
     border: 2px solid var(--cor-borda-card);
     border-radius: 12px;
@@ -101,7 +88,6 @@ header {
 
 .details-section h2 {
     color: var(--cor-destaque);
-    /* Títulos em cor de destaque */
     border-bottom: 2px solid var(--cor-destaque);
     padding-bottom: 10px;
     margin-top: 0;
@@ -109,15 +95,12 @@ header {
     font-size: 1.8em;
 }
 
-/* ============================= */
-/* 4. Informações Principais do Personagem (Card 1) */
-/* ============================= */
+
 .details-main-section {
     display: flex;
     flex-direction: column;
     gap: 30px;
     margin-bottom: 40px;
-    /* Remove o estilo de card base para que o .details-info-area o aplique */
     background: none;
     border: none;
     box-shadow: none;
@@ -127,7 +110,6 @@ header {
 .details-image-area img {
     width: 100%;
     max-width: 200px;
-    /* Tamanho da imagem de destaque */
     height: auto;
     border-radius: 50%;
     /* Imagem redonda */
@@ -154,9 +136,6 @@ header {
     color: var(--cor-texto);
 }
 
-/* ============================= */
-/* 5. Localização e Origem (Card 2) */
-/* ============================= */
 #locationInfo {
     border-left: 5px solid var(--cor-primaria);
 }
@@ -165,12 +144,11 @@ header {
     display: grid;
     gap: 20px;
     grid-template-columns: 1fr;
-    /* Padrão Mobile */
+
 }
 
 .location-card {
     background-color: #2a4c49;
-    /* Sub-card com tom ligeiramente diferente */
     padding: 20px;
     border-radius: 8px;
     border: 1px solid var(--cor-borda-card);
@@ -183,9 +161,6 @@ header {
     font-size: 1.3em;
 }
 
-/* ============================= */
-/* 6. Lista de Episódios (Card 3) */
-/* ============================= */
 #episodeList {
     border-left: 5px solid var(--cor-destaque);
 }
@@ -219,13 +194,8 @@ header {
     flex-shrink: 0;
     margin-left: 10px;
 }
-
-/* ============================= */
-/* 7. Media Query (Desktop/Tablet) */
-/* ============================= */
 @media (min-width: 768px) {
 
-    /* Informações Principais: Layout ao lado (Imagem e Info) */
     .details-main-section {
         flex-direction: row;
         align-items: flex-start;
@@ -245,7 +215,7 @@ header {
         padding-top: 0;
     }
 
-    /* Localização: 2 Colunas */
+
     .location-cards-container {
         grid-template-columns: 1fr 1fr;
     }
