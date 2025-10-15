@@ -1,4 +1,5 @@
 let currentPage = 1;
+url = "https://rickandmortyapi.com/api/character"
 
 async function CallApi(url) {
 
